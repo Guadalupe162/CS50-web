@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <title>Google Advanced Search</title>
+        <link rel="Stylesheet" href="stylesheet.css">
+    </head>
+
+    <body>
+
+        <div class="Buscadores">
+            <a href="index.html">Search</a>
+            <a href="Google_Image_Search.html">Image</a>
+        </div>
+
+        <h1>Búsqueda Avanzada</h1>
+        <h2>Buscar paginas con... </h2>
+        
+        <form action="https://www.google.com/advanced_search">     
+            <table>
+                <tbody>
+                        <tr>
+                            <td>todas estas palabras: </td>
+                            <td><input type="text" name="q" class="advanced-input"></td>
+                        </tr>
+                        <tr>
+                            <td>esta palabra o frase exacta: </td>
+                            <td><input type="text" name="as_epq" class="advanced-input"></td>
+                        </tr>
+                        <tr>
+                            <td>cualquiera de estas palabras: </td>
+                            <td><input type="text" name="as_oq" class="advanced-input"></td>
+                        </tr>
+                        <tr>
+                            <td>ninguna de estas palabras: </td>
+                            <td><input type="text" name="as_eq" class="advanced-input"></td>
+                        </tr>    
+                </tbody>
+            </table>        
+            <div class="container-button">
+                <button id="buttonAd" type="submit">Busqueda Avanzada</button>  
+            </div>
+        </form> 
+    </body>
+</html>
+
